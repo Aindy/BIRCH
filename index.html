@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крестики-нолики | Играй и выигрывай!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="game-wrapper">
+            <header class="header">
+                <h1 class="title">✨ Крестики-нолики ✨</h1>
+                <p class="subtitle">Играй против компьютера и выигрывай промокоды!</p>
+            </header>
+
+            <div class="game-info">
+                <div class="player-info">
+                    <span class="player-label">Вы играете:</span>
+                    <span class="player-symbol">❌</span>
+                </div>
+                <div class="status" id="status">Ваш ход</div>
+                <div class="computer-info">
+                    <span class="computer-label">Компьютер:</span>
+                    <span class="computer-symbol">⭕</span>
+                </div>
+            </div>
+
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+
+            <div class="promo-modal" id="promoModal">
+                <div class="modal-content">
+                    <div class="celebration">🎉</div>
+                    <h2 class="modal-title">Поздравляем!</h2>
+                    <p class="modal-text">Вы выиграли! Ваш промокод на скидку:</p>
+                    <div class="promo-code" id="promoCode"></div>
+                    <button class="btn btn-primary" onclick="resetGame()">Играть снова</button>
+                </div>
+            </div>
+
+            <div class="lose-modal" id="loseModal">
+                <div class="modal-content">
+                    <div class="sad-emoji">😔</div>
+                    <h2 class="modal-title">Не расстраивайтесь!</h2>
+                    <p class="modal-text">Попробуйте ещё раз, удача обязательно улыбнётся!</p>
+                    <button class="btn btn-primary" onclick="resetGame()">Играть снова</button>
+                </div>
+            </div>
+
+            <button class="btn btn-secondary" id="resetBtn" onclick="resetGame()">Новая игра</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
